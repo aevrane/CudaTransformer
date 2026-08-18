@@ -1,0 +1,47 @@
+MINA_TRANSFORMER_GOLDEN_TEXT_V2
+fixture rmsnorm
+meta epsilon 1e-5
+meta layout vectors
+meta oracle_target transformer_phase2_stage_a_dense
+meta target_activation exact_erf_gelu
+meta target_context_length 2048
+meta target_ff_dim 4096
+meta target_heads 16
+meta target_layers 32
+meta target_model_dim 1024
+meta target_norm pre_norm_rmsnorm
+meta target_position_encoding rope
+meta target_tied_embeddings true
+meta target_vocab_size 32000
+meta value_type ieee754_binary64
+section grad.gain 1 4 4
+-0.028818754948414807
+0.018444003166985475
+0.016138502771112288
+-0.018444003166985475
+section grad.x 1 4 4
+-0.11221139474266767
+-0.046400807207303808
+0.033938654497381385
+0.071325112627148662
+section input.gain 1 4 4
+1
+0.90000000000000002
+1.1000000000000001
+0.80000000000000004
+section input.upstream 1 4 4
+-0.050000000000000003
+-0.02
+0.01
+0.040000000000000001
+section input.x 1 4 4
+0.25
+-0.40000000000000002
+0.69999999999999996
+-0.20000000000000001
+section output.y 1 4 4
+0.57637509896829608
+-0.82998014251434638
+1.7752353048223519
+-0.36888006333970952
+end

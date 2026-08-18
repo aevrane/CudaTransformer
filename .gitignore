@@ -1,0 +1,9 @@
+build/
+*.user
+.vs/
+*.suo
+*.sdf
+*.opensdf
+CMakeSettings.json
+checkpoints/
+*.log

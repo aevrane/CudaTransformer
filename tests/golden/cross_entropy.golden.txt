@@ -1,0 +1,31 @@
+MINA_TRANSFORMER_GOLDEN_TEXT_V2
+fixture cross_entropy
+meta layout vocab
+meta oracle_target transformer_phase2_stage_a_dense
+meta target 2
+meta target_activation exact_erf_gelu
+meta target_context_length 2048
+meta target_ff_dim 4096
+meta target_heads 16
+meta target_layers 32
+meta target_model_dim 1024
+meta target_norm pre_norm_rmsnorm
+meta target_position_encoding rope
+meta target_tied_embeddings true
+meta target_vocab_size 32000
+meta value_type ieee754_binary64
+section grad.logits 1 5 5
+0.22143791662666212
+0.16404524338683044
+-0.70109007791021949
+0.13430888565696047
+0.18129803223976643
+section input.logits 1 5 5
+0.20000000000000001
+-0.10000000000000001
+0.5
+-0.29999999999999999
+0
+section output.loss 0 1
+1.2076130148943174
+end
